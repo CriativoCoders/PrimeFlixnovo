@@ -1,42 +1,173 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+/* App.css */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #eee;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
   text-align: center;
+  margin-bottom: 30px;
+  color: #ff6f61;
+  text-shadow: 1px 1px 3px #000;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.catalog {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
 }
 
 .card {
-  padding: 2em;
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(255, 111, 97, 0.4);
+  width: 200px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
 }
 
-.read-the-docs {
-  color: #888;
+.card:hover {
+  transform: scale(1.05)/* App.css */
+
+/* Reset básico e fonte agradável */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  color: #f0f0f0;
+  margin: 0;
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* Título centralizado com sombra */
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 700;
+  font-size: 2.8rem;
+  color: #ffffff;
+  text-shadow: 0 3px 6px rgba(0,0,0,0.6);
+}
+
+/* Container do catálogo */
+.catalog {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* Card estilizado */
+.card {
+  background-color: #ffffff10; /* branco com transparência */
+  border-radius: 15px;
+  width: 220px;
+  overflow: hidden;
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.2),
+    0 0 8px rgba(52, 152, 219, 0.6);
+  backdrop-filter: blur(10px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.4),
+    0 0 20px rgba(52, 152, 219, 0.9);
+}
+
+/* Imagem do filme */
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 3px solid #2980b9;
+  transition: filter 0.3s ease;
+}
+
+.card:hover img {
+  filter: brightness(1.1);
+}
+
+/* Conteúdo dentro do card */
+.card-content {
+  padding: 18px 20px;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  color: #ecf0f1;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.card-content p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #bdc3c7;
+  line-height: 1.3;
+}
+
+/* Input de busca estilizado */
+input[type="text"] {
+  display: block;
+  margin: 0 auto 35px auto;
+  padding: 12px 20px;
+  width: 320px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  box-shadow: 0 3px 15px rgba(52, 152, 219, 0.4);
+  transition: box-shadow 0.3s ease;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  box-shadow: 0 5px 20px rgba(52, 152, 219, 0.8);
+}
+
+/* Mensagem de carregamento ou vazio */
+.loading, .empty {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ecf0f1aa;
+  margin-top: 30px;
+}
+;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  color: #ff6f61;
+}
+
+.card-content p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #ccc;
 }
